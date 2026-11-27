@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: white;
+    background-image: url("sistspd.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.top {
+    text-align: center;
+    padding: 20px;
+}
+
+.top h1, .top h2, .top p,
+.grid h2, .grid p,
+.left h2, .left p,
+footer p {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+
+:single-button{
+    padding: 10px;
+    cursor: pointer;
+}
+
+#btn1:hover {
+    background: yellow;
+}
+
+#btn2:hover {
+    background: yellow;
+}
+
+footer {
+    text-align: center;
+    margin: 20px 0;
+}
+.top {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+}
+
+.top img {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 80px;
+    height: auto;
+}
+.top {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+}
+
+.top img {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 80px;
+    height: auto;
+    filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.55));
+}
+
+.top h1,
+.top h2,
+.left h2,
+.grid h2,
+footer p {
+    color: rgb(228, 156, 156);
+    font-weight: 700;
+    text-shadow:
+        0 2px 4px rgba(233, 204, 204, 0.95),
+        0 0 12px rgba(90, 91, 92, 0.75);
+}
+
+.top h1 {
+    color: #230320;
+}
+
+.top h2,
+.grid h2,
+.left h2 {
+    color: ghostwhite;
